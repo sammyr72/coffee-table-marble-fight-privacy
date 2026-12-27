@@ -4,11 +4,11 @@ title: Coffee Table Marble Fight - Privacy Policy
 
 # Coffee Table Marble Fight: Privacy Policy
 
-**Effective:** 24 December 2026  
+**Effective:** 26 December 2026  
 **Developer:** Baglunch Games (Sam Robison)  
 **Contact:** baglunchgames@gmail.com
 
-Coffee Table Marble Fight (formerly Sirius Marble Fight) is a mixed-reality marble brawler for Meta Quest. This policy says what information the game collects, why, who can see it, how long we keep it, and how you can ask us to delete it. We have tried to keep it plain.
+Coffee Table Marble Fight is a mixed-reality marble brawler for Meta Quest. This policy says what information the game collects, why, who can see it, how long we keep it, and how you can ask us to delete it. We have tried to keep it plain.
 
 ## The short version
 
